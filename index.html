@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Sayur 🎉</title>
+
+<style>
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Arial;
+    background: linear-gradient(45deg, #ff4e50, #f9d423, #24c6dc, #5433ff);
+    background-size: 400% 400%;
+    animation: bg 8s infinite alternate;
+}
+
+@keyframes bg {
+    0% {background-position: left;}
+    100% {background-position: right;}
+}
+
+h1 {
+    font-size: 50px;
+    color: white;
+    margin-top: 50px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px white; }
+    to { text-shadow: 0 0 30px pink; }
+}
+
+img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    margin-top: 20px;
+    border: 5px solid white;
+    object-fit: cover;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 20px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#msg {
+    margin-top: 25px;
+    font-size: 24px;
+    color: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday Sayur 🎂</h1>
+
+<!-- ✅ Yaha correct photo path dala hai -->
+<img src="photo.jpg.jpeg" alt="Sayur Photo">
+
+<p>Ye surprise sirf tumhare liye hai 💖</p>
+
+<button onclick="showMessage()">Click for Surprise 🎁</button>
+
+<p id="msg"></p>
+
+<script>
+function showMessage() {
+    document.getElementById("msg").innerHTML =
+    "💖 Sayur, tum meri life ka sabse special part ho 💖 <br> Happy Birthday 🎉 Hamesha khush raho 😊✨";
+}
+</script>
+
+</body>
+</html>
